@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruit Cart</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f8f8f8;
+}
+
+/* Header */
+header{
+    background:linear-gradient(to right,#f58cab,#f7b3b3);
+    color:white;
+    text-align:center;
+    padding:30px 0;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Cards */
+.container{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:50px 20px;
+}
+
+.card{
+    width:220px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+    padding:15px;
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.card img{
+    width:190px;
+    height:220px;
+    border-radius:8px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#ff4f7a;
+    font-size:28px;
+    margin-top:15px;
+}
+
+.card p{
+    font-size:28px;
+    color:#444;
+    margin-top:8px;
+}
+
+/* Footer */
+footer{
+    background:linear-gradient(to right,#f58cab,#d97b94);
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍉 Fruit Cart 🍍</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Fruits</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400" alt="">
+        <h3>Apple Fresh</h3>
+        <p>Price:120</p>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg" alt="">
+        <h3>Banana Bunch</h3>
+        <p>Price:150</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400" alt="">
+        <h3>Berry Mix</h3>
+        <p>Price:180</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400" alt="">
+        <h3>Mango King</h3>
+        <p>Price:200</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=400" alt="">
+        <h3>Minty Grapes</h3>
+        <p>Price:250</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2025 Fruit Cart. Made with 🍎 and freshness.
+</footer>
+
+</body>
+</html>
